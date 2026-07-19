@@ -1,0 +1,13 @@
+# Smithery configuration file: https://smithery.ai/docs/build/project-config
+
+startCommand:
+  type: stdio
+  configSchema:
+    # edi-mcp needs no configuration: documents are passed as tool arguments
+    type: object
+    properties: {}
+  commandFunction:
+    # A JS function that produces the CLI command to start the MCP on stdio.
+    |-
+    (config) => ({ command: "node", args: ["dist/index.js"] })
+  exampleConfig: {}
