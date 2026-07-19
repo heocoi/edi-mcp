@@ -4,6 +4,11 @@
   "description": "MCP server that lets AI agents parse, validate, summarize and acknowledge EDI documents (X12 & EDIFACT). Zero-dependency parser, works with Claude, Cursor and any MCP client.",
   "license": "MIT",
   "author": "Anh Phong Pham",
+  "mcpName": "io.github.heocoi/edi-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heocoi/edi-mcp.git"
+  },
   "type": "module",
   "bin": {
     "edi-mcp": "dist/index.js"
